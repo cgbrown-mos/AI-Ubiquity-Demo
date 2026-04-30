@@ -1,0 +1,471 @@
+body {
+   overflow-x: hidden; 
+   background-color: white;
+   margin: 0px;
+}
+.container {
+   margin: 0px;
+   width: 100vw;
+}
+  
+ /* MOS header */
+header {
+    display: block;
+    background-color: black;
+    margin: 0px;
+    padding: 10px;
+    height: 20px;
+    /* width: min(1.7778 * (100vh - 40px) - 20px, 100vw - 20px); */
+    width: calc(100vw - 20px);
+    min-width: 400px;
+}
+header a {
+    padding-left: 10px;
+    vertical-align: middle;
+}
+header img {
+    height: 18px;
+}
+header #language-selection {
+    padding-right: 40px;
+    float: right;
+    vertical-align: middle;
+    font-family: ff-meta-web-pro,sans-serif;
+    font-size: 12px;
+}
+header fieldset {
+    display: block;
+    margin: 0;
+    padding: 0;
+    background-color: transparent;
+    border: none;
+    color: white;
+}
+header legend {
+    display: none;
+}
+
+ /* Activity title */
+ .intro {
+    position: absolute;
+    z-index: 1;
+    display: block;
+    visibility: visible;
+    /* width: min(1.7778 * (100vh - 40px), 100vw);
+    height: min(0.5625 * 100vw, calc(100vh - 40px)); */
+    width: 100vw;
+    height: calc(0.5625 * 100vw);
+    min-width: 400px;
+    min-height: 225px;
+    background-color: rgba(0, 0, 0, 0.9);
+    color: white;
+ }
+ .intro h1 {
+    display: block;
+    margin: 6% auto 0% auto;
+    width: 50%;
+    font-family: margin-mvb,sans-serif;
+    font-weight: bold;
+    font-size: max(20px, 2.2vw);
+    border-bottom: calc(0.1vw + 1px) solid white;
+ }
+ .intro p {
+    display: block;
+    margin: 2% auto 0% auto;
+    width: 50%;
+    font-family: ff-meta-web-pro,sans-serif;
+    font-size: max(8px, 1.6vw);
+    color: #ccc;
+ }
+ .intro h2 {
+   display: block;
+   margin: 2% auto 0% auto;
+   width: 50%;
+   font-family: ff-meta-web-pro,sans-serif;
+   font-size: max(8px, 1.6vw);
+   font-weight: bold;
+   color: white;
+ }
+ button.start  {
+    display: block;
+    margin: 5% auto 0% auto;
+    width: 10%;
+    height: 8%;
+    border: calc(0.1vw + 1px) solid #F0FF08;
+    color: white;
+    font-family: ff-meta-web-pro,sans-serif;
+    font-size: max(8px, 1.6vw);
+    font-weight: bold;
+    text-align: center;
+ }
+ button.start:hover  {
+    cursor: pointer;
+    transform: scale(1.05);
+ }
+
+.activity {
+   display: block;
+   position: relative;
+   margin: 0;
+   /* width: min(1.7778 * (100vh - 40px), 100vw);
+   height: min(0.5625 * 100vw, calc(100vh - 40px)); */
+   width: 100vw;
+   height: calc(0.5625 * 100vw);
+   min-width: 400px;
+   min-height: 225px;
+}
+h2#activity-prompt {
+   display: block;
+   position: absolute;
+   margin: 0;
+   width: 100%;
+   top: 0.5%;
+   text-align: center;
+   font-family: ff-meta-web-pro,sans-serif;
+   font-size: 1.6vw;
+   font-weight: bold;
+   color: black;
+   z-index: 10;
+ }
+img.activity-image {
+    display: block;
+    position: absolute;
+    width: 100vw;
+    height: auto;
+    /* height: calc(100vh - 40px); */
+    min-width: 400px;
+    min-height: 225px;
+ }
+
+
+button  {
+   vertical-align: top;
+   background-color: transparent;
+   border: none;
+}
+button.object,
+button.object  {
+   visibility: hidden;
+   background-repeat: no-repeat;
+   background-position: center;
+}
+button:hover.object,
+button:focus.object  {
+   /* background-color: rgba(0, 191, 255, 0.1); */
+   /* background-color: rgba(255, 255, 0, 0.2); */
+   /* border: calc(0.4vw + 1px) solid deepskyblue; */
+   cursor: pointer;
+}
+button#ai-1.object  {
+   position: absolute;
+   left: 13.75%;
+   top: 29.4%;
+   width: 2.5%;
+   height: calc(16 / 9 * 2.5%);
+   background-image: none;
+}
+button#ai-1.object:hover,
+button#ai-1.object:focus {
+   background-image: url("../images/ai-1-car-keys-highlight.svg");
+   background-size: 70%;
+}
+button#ai-2.object  {
+   position: absolute;
+   left: 72.33%;
+   top: 25.3%;
+   width: 2.75%;
+   height: calc(16 / 9 * 3.5%);
+}
+button#ai-2.object:hover,
+button#ai-2.object:focus {
+   background-image: url("../images/ai-2-smart-assistant-highlight.svg");
+   background-size: 80%;
+}
+button#ai-3.object  {
+   position: absolute;
+   left: 23.7%;
+   top: 25.8%;
+   width: 7.4%;
+   height: calc(16 / 9 * 4.5%);
+}
+button#ai-3.object:hover,
+button#ai-3.object:focus {
+   background-image: url("../images/ai-3-social-media-highlight.svg");
+   background-size: 95%;
+}
+ button#ai-4.object  {
+   position: absolute;
+   left: 62.7%;
+   top: 17.7%;
+   width: 9%;
+   height: calc(16 / 9 * 14%);
+}
+button#ai-4.object:hover,
+button#ai-4.object:focus {
+   background-image: url("../images/ai-4-movie-poster-highlight.svg");
+   background-size: 91%;
+}
+ button#ai-5.object  {
+   position: absolute;
+   left: 44.7%;
+   top: 61.7%;
+   width: 5.6%;
+   height: calc(16 / 9 * 4.6%);
+}
+button#ai-5.object:hover,
+button#ai-5.object:focus {
+   background-image: url("../images/ai-5-headphones-highlight.svg");
+   background-size: 94%;
+}
+ button#ai-6.object  {
+   position: absolute;
+   left: 61.14%;
+   top: 60.05%;
+   width: 5.95%;
+   height: calc(16 / 9 * 3%);
+}
+button#ai-6.object:hover,
+button#ai-6.object:focus {
+   background-image: url("../images/ai-6-wallet-highlight.svg");
+   background-size: 92%;
+}
+ button#ai-7.object  {
+   position: absolute;
+   left: 52.9%;
+   top: 29.3%;
+   width: 7%;
+   height: calc(16 / 9 * 8%);
+}
+button#ai-7.object:hover,
+button#ai-7.object:focus {
+   background-image: url("../images/ai-7-groceries-highlight.svg");
+   background-size: 87%;
+}
+ button#ai-8.object  {
+   position: absolute;
+   left: 17.1%;
+   top: 16.72%;
+   width: 5%;
+   height: calc(16 / 9 * 6.5%);
+}
+button#ai-8.object:hover,
+button#ai-8.object:focus {
+   background-image: url("../images/ai-8-exams-highlight.svg");
+   background-size: 86%;
+}
+ button#ai-9.object  {
+   position: absolute;
+   left: 19.41%;
+   top: 31.04%;
+   width: 4.75%;
+   height: calc(16 / 9 * 3.95%);
+}
+button#ai-9.object:hover,
+button#ai-9.object:focus {
+   background-image: url("../images/ai-9-video-call-highlight.svg");
+   background-size: 82%;
+}
+ button#ai-10.object  {
+   position: absolute;
+   left: 59.76%;
+   top: 53.75%;
+   width: 6%;
+   height: calc(16 / 9 * 1.5%);
+}
+button#ai-10.object:hover,
+button#ai-10.object:focus {
+   background-image: url("../images/ai-10-smart-watch-highlight.svg");
+   background-size: 90%;
+}
+
+.overlay {
+   visibility: hidden;
+   display: block;
+   position: absolute;
+   width: 100%;
+   height: 100%;
+   background-color: rgba(0, 0, 0, 0.9);
+}
+
+.popup {
+   visibility: hidden;
+   display: block;
+   z-index: 10;
+   background-color: white;
+   padding: 2% 2%;
+   box-shadow: 0  0 2vw 1vw rgba(0, 0, 0, 0.2);
+   /* border: max(2px, 0.4vw) solid black; */
+   border-radius: max(12px, 1.0vw);
+   
+   position: absolute;
+   left: 8%;
+   top: 6%;
+   width: 80%;
+   height: 80%;
+}
+.popup-top {
+   display: block;
+   z-index: 10;
+   background-color: rgb(252, 234, 182 );
+   border-radius: max(12px, 1.0vw) max(12px, 1.0vw) 0px 0px;
+   position: absolute;
+   left: 0%;
+   top: 0%;
+   width: 100%;
+   height: 50%;
+}
+.popup-bottom {
+   display: block;
+   z-index: 10;
+   background-color: white;
+   border-radius: 0px 0px max(12px, 1.0vw) max(12px, 1.0vw);
+   position: absolute;
+   left: 0%;
+   top: 50%;
+   width: 100%;
+   height: 50%;
+}
+
+.popup-image-container {
+   display: inline-block;
+   width: 20%;
+   padding: 1%;
+   vertical-align: center;
+}
+.popup-text-container {
+   display: inline-block;
+   width: 60%;
+   padding: 1%;
+   vertical-align: top;
+}
+
+.popup img.popup-image {
+   display: block;
+}
+.popup h1 {
+   display: block;
+   margin: 0px 0px 0.6vw 0px;
+   font-family: margin-mvb,sans-serif;
+   font-weight: bold;
+   font-size: max(8px, 2.8vw);
+}
+.popup h2.question {
+   display: block;
+   position: relative;
+   margin: 1.0vw 0px 0.5vw 0px;
+   padding: 1vw;
+   font-family: ff-meta-web-pro,sans-serif;
+   font-weight: bold;
+   font-size: max(6px, 1.4vw);
+   background-color: white;
+   /* border: max(1px, 0.2vw) solid black; */
+   border-radius: max(4px, 0.5vw);
+}
+.popup h2.question:before {
+   content: "";
+   position: absolute;
+   top: 50%;
+   transform: translateY(-50%);
+   right: 100%;
+   border-top: 1vw solid transparent;
+   border-right: 1.4vw solid white;
+   border-bottom: 1vw solid transparent; 
+}
+.popup p {
+   display: block;
+   margin: 0px;
+   font-family: ff-meta-web-pro,sans-serif;
+   font-size: max(6px, 1.3vw);
+}
+.popup video {
+   width: 100%;
+   margin: 0px;
+   padding: 0px;
+}
+.popup video:hover {
+   cursor: pointer;
+}
+.popup video::cue {
+   font-size: 1.6vw;
+}
+
+.video-wrapper-left {
+   display: inline-block;
+   position: relative;
+   width: 46%;
+   margin-top: 1.75%;
+   margin-left: 2.5%;
+   margin-right: 2.75%;
+}
+.video-wrapper-right {
+   display: inline-block;
+   position: relative;
+   width: 46%;
+   margin-top: 1.75%;
+}
+
+button.video-button {
+   position: absolute;
+   width: 100%;
+   height: 100%;
+   top: 0;
+   left: 0;
+   z-index: 100;
+   background-image: url("../images/video-overlay.svg");
+   background-repeat: no-repeat;
+}
+button.video-button:hover {
+   cursor: pointer;
+   background-image: url("../images/video-overlay-hover.svg");
+}
+
+h2.video-title {
+   display: block;
+   position: absolute;
+   top: 2%;
+   z-index: 200;
+   width: 100%;
+   text-align: center;
+   font-family: ff-meta-web-pro,sans-serif;
+   font-weight: bold;
+   font-size: max(6px, 1.6vw);
+   color: white;
+}
+
+img.video-icon {
+   display: block;
+   position: absolute;
+   top: 0;
+   left: 0;
+   width: 100%;
+   height: 100%;
+   min-width: 0px;
+   min-height: 0px;
+}
+ 
+button.close {
+   display: block;
+   position: absolute;
+   top: 5%;
+   right: 5%;
+   width: 3vw;
+   height: 3vw;
+   z-index: 100;
+   background-image: url("../images/close-icon.svg");
+   background-repeat: no-repeat;
+}
+button.close:hover,
+button.close:focus {
+   cursor: pointer;
+   transform: scale(1.1);
+}
+
+.screenreader-only:not(:focus):not(:active) {
+   clip: rect(0 0 0 0); 
+   clip-path: inset(50%);
+   height: 1px;
+   overflow: hidden;
+   position: absolute;
+   white-space: nowrap; 
+   width: 1px;
+}

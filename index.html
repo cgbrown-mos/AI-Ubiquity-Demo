@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Adobe Fonts-->
+<link rel="stylesheet" href="https://use.typekit.net/yhm0apt.css">
+
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-N3HBBS');</script>
+<!-- End Google Tag Manager -->    
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=UA-45777805-2"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'UA-45777805-2');
+</script>
+
+<title aria-hidden="true" id="page-title">AI is All Around Us</title>
+
+<meta charset="UTF-8">
+<meta name="description" content="Search the room to find the everyday objects that use AI technologies.">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Museum of Science">
+<meta property="og:title" content="AI is All Around Us" />
+<meta property="og:description" content="Search the room to find the everyday objects that use AI technologies." />
+<meta property="og:image" content="http://virtualexhibits.mos.org/ai-ubiquity/images/ai-ubiquity_og.png" />
+<meta property="og:url" content="http://virtualexhibits.mos.org/ai-ubiquity" />
+
+<link rel="stylesheet" href="css/activity.css">
+
+</head>
+<body>
+    <header>
+        <!-- Google Tag Manager (noscript) -->
+        <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-N3HBBS"
+        height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+        <!-- End Google Tag Manager (noscript) -->
+
+        <a id="homepage-link" aria-label="" href="https://www.mos.org/" target="_blank">
+            <img aria-hidden="true" src="images/mos-logo.svg">
+        </a>
+
+        <div id="language-selection">
+            <fieldset>
+                <input aria-label="" id="english" type="radio" class="language-option" name="language" value="on" checked>
+                <label aria-hidden="true" for="english">English</label>
+                <input aria-label="" id="spanish" type="radio" class="language-option" name="language" value="off">
+                <label aria-hidden="true" for="spanish">Espa&#241ol</label>
+            </fieldset> 
+        </div>
+    </header>
+
+    <div class="container">
+        <div class="intro">
+            <h1 id="intro-title">AI is All Around Us</h1>
+            <p id="intro-description">Artificial intelligence is embedded in our everyday environments. 
+                Our experiences with these technologies inform our attitudes and beliefs about how, when, and where they should be used. 
+                In this activity, you will explore examples of AI technologies and learn about the impacts of AI on the people that use it</p>
+            <h2 class="bold" id="intro-prompt">Search the room to find the everyday objects that use AI technologies.</h2>
+            <button class="start" id="start-button" type="button" onclick="startActivity(this)">Start</button>
+        </div>
+
+        <div class="activity">
+            <h2 aria-hidden="true" id="activity-prompt">Search the room to find the everyday objects that use AI technologies.</h2>
+            <img aria-hidden="true" id="dorm-room" class="activity-image" src="images/dorm-room.svg" alt="">
+            
+            <button aria-label="" class="object" id="ai-1" type="button" onclick="selectObject(this)" ></button>
+            <div class="popup" id="ai-1-popup" role="dialog">
+                <div class="popup-top">
+                    <div class="popup-image-container">
+                        <img id="ai-1-image" class="popup-image" src="images/ai-1-car-keys.svg" alt="">
+                    </div>
+                    <div class="popup-text-container">
+                        <h1 id="ai-1-title"></h1>
+                        <p id="ai-1-description"></p>
+                        <h2 class="question" id="ai-1-question"></h2>
+                    </div>
+                </div>
+                <div class="popup-bottom">
+                    <h1 class="screenreader-only">In the following two videos, people share their contrasting opinions about this AI technology.</h1>
+                    <div class="video-wrapper-left">
+                        <button class="video-button" type="button" aria-label="" >
+                            <h2 class="video-title" id="ai-1-opinion-a"></h2>
+                        </button>
+                        <video id="ai-1-opinion-a-video" playsinline>
+                            <source src="videos/english/ai-1-opinion-a.mp4" type="video/mp4">
+                        </video>
+                    </div>
+                    <div class="video-wrapper-right">
+                        <button class="video-button" type="button" aria-label="" >
+                            <h2 class="video-title" id="ai-1-opinion-b"></h2>
+                        </button>
+                        <video id="ai-1-opinion-b-video" playsinline>
+                            <source src="videos/english/ai-1-opinion-b.mp4" type="video/mp4">
+                        </video>
+                    </div>
+                </div>
+                <button aria-label="" class="close" type="button" onclick="closePopup(this)"></button>
+            </div>
+
+            <button aria-label="" class="object" id="ai-8" type="button" onclick="selectObject(this)" ></button>
+            <div class="popup" id="ai-8-popup" role="dialog">
+                <div class="popup-top">
+                    <div class="popup-image-container">
+                        <img id="ai-8-image" class="popup-image" src="images/ai-8-exams.svg" alt="">
+                    </div>
+                    <div class="popup-text-container">
+                        <h1 id="ai-8-title"></h1>
+                        <p id="ai-8-description"></p>
+                        <h2 class="question" id="ai-8-question"></h2>
+                    </div>
+                </div>
+                <div class="popup-bottom">
+                    <h1 class="screenreader-only">In the following two videos, people share their contrasting opinions about this AI technology.</h1>
+                    <div class="video-wrapper-left">
+                        <button class="video-button" type="button" aria-label="" >
+                            <h2 class="video-title" id="ai-8-opinion-a"></h2>
+                        </button>
+                        <video id="ai-8-opinion-a-video" playsinline>
+                            <source src="videos/english/ai-8-opinion-a.mp4" type="video/mp4">
+                        </video>
+                    </div>
+                    <div class="video-wrapper-right">
+                        <button class="video-button" type="button" aria-label="" >
+                            <h2 class="video-title" id="ai-8-opinion-b"></h2>
+                        </button>
+                        <video id="ai-8-opinion-b-video" playsinline>
+                            <source src="videos/english/ai-8-opinion-b.mp4" type="video/mp4">
+                        </video>
+                    </div>
+                </div>
+                <button aria-label="" class="close" type="button" onclick="closePopup(this)"></button>
+            </div>
+
+            <button aria-label="" class="object" id="ai-9" type="button" onclick="selectObject(this)" ></button>
+            <div class="popup" id="ai-9-popup" role="dialog">
+                <div class="popup-top">
+                    <div class="popup-image-container">
+                        <img id="ai-9-image" class="popup-image" src="images/ai-9-video-call.svg" alt="">
+                    </div>
+                    <div class="popup-text-container">
+                        <h1 id="ai-9-title"></h1>
+                        <p id="ai-9-description"></p>
+                        <h2 class="question" id="ai-9-question"></h2>
+                    </div>
+                </div>
+                <div class="popup-bottom">
+                    <h1 class="screenreader-only">In the following two videos, people share their contrasting opinions about this AI technology.</h1>
+                    <div class="video-wrapper-left">
+                        <button class="video-button" type="button" aria-label="" >
+                            <h2 class="video-title" id="ai-9-opinion-a"></h2>
+                        </button>
+                        <video id="ai-9-opinion-a-video" playsinline>
+                            <source src="videos/english/ai-9-opinion-a.mp4" type="video/mp4">
+                        </video>
+                    </div>
+                    <div class="video-wrapper-right">
+                        <button class="video-button" type="button" aria-label="" >
+                            <h2 class="video-title" id="ai-9-opinion-b"></h2>
+                        </button>
+                        <video id="ai-9-opinion-b-video" playsinline>
+                            <source src="videos/english/ai-9-opinion-b.mp4" type="video/mp4">
+                        </video>
+                    </div>
+                </div>
+                <button aria-label="" class="close" type="button" onclick="closePopup(this)"></button>
+            </div>
+
+            <button aria-label="" class="object" id="ai-3" type="button" onclick="selectObject(this)" ></button>
+            <div class="popup" id="ai-3-popup" role="dialog">
+                <div class="popup-top">
+                    <div class="popup-image-container">
+                        <img id="ai-3-image" class="popup-image" src="images/ai-3-social-media.svg" alt="">
+                    </div>
+                    <div class="popup-text-container">
+                        <h1 id="ai-3-title"></h1>
+                        <p id="ai-3-description"></p>
+                        <h2 class="question" id="ai-3-question"></h2>
+                    </div>
+                </div>
+                <div class="popup-bottom">
+                    <h1 class="screenreader-only">In the following two videos, people share their contrasting opinions about this AI technology.</h1>
+                    <div class="video-wrapper-left">
+                        <button class="video-button" type="button" aria-label="" >
+                            <h2 class="video-title" id="ai-3-opinion-a"></h2>
+                        </button>
+                        <video id="ai-3-opinion-a-video" playsinline>
+                            <source src="videos/english/ai-3-opinion-a.mp4" type="video/mp4">
+                        </video>
+                    </div>
+                    <div class="video-wrapper-right">
+                        <button class="video-button" type="button" aria-label="" >
+                            <h2 class="video-title" id="ai-3-opinion-b"></h2>
+                        </button>
+                        <video id="ai-3-opinion-b-video" playsinline>
+                            <source src="videos/english/ai-3-opinion-b.mp4" type="video/mp4">
+                        </video>
+                    </div>
+                </div>
+                <button aria-label="" class="close" type="button" onclick="closePopup(this)"></button>
+            </div>
+
+            <button aria-label="" class="object" id="ai-7" type="button" onclick="selectObject(this)" ></button>
+            <div class="popup" id="ai-7-popup" role="dialog">
+                <div class="popup-top">
+                    <div class="popup-image-container">
+                        <img id="ai-7-image" class="popup-image" src="images/ai-7-groceries.svg" alt="">
+                    </div>
+                    <div class="popup-text-container">
+                        <h1 id="ai-7-title"></h1>
+                        <p id="ai-7-description"></p>
+                        <h2 class="question" id="ai-7-question"></h2>
+                    </div>
+                </div>
+                <div class="popup-bottom">
+                    <h1 class="screenreader-only">In the following two videos, people share their contrasting opinions about this AI technology.</h1>
+                    <div class="video-wrapper-left">
+                        <button class="video-button" type="button" aria-label="" >
+                            <h2 class="video-title" id="ai-7-opinion-a"></h2>
+                        </button>
+                        <video id="ai-7-opinion-a-video" playsinline>
+                            <source src="videos/english/ai-7-opinion-a.mp4" type="video/mp4">
+                        </video>
+                    </div>
+                    <div class="video-wrapper-right">
+                        <button class="video-button" type="button" aria-label="" >
+                            <h2 class="video-title" id="ai-7-opinion-b"></h2>
+                        </button>
+                        <video id="ai-7-opinion-b-video" playsinline>
+                            <source src="videos/english/ai-7-opinion-b.mp4" type="video/mp4">
+                        </video>
+                    </div>
+                </div>
+                <button aria-label="" class="close" type="button" onclick="closePopup(this)"></button>
+            </div>
+
+            <button aria-label="" class="object" id="ai-4" type="button" onclick="selectObject(this)" ></button>
+            <div class="popup" id="ai-4-popup" role="dialog">
+                <div class="popup-top">
+                    <div class="popup-image-container">
+                        <img id="ai-4-image" class="popup-image" src="images/ai-4-movie-poster.svg" alt="">
+                    </div>
+                    <div class="popup-text-container">
+                        <h1 id="ai-4-title"></h1>
+                        <p id="ai-4-description"></p>
+                        <h2 class="question" id="ai-4-question"></h2>
+                    </div>
+                </div>
+                <div class="popup-bottom">
+                    <h1 class="screenreader-only">In the following two videos, people share their contrasting opinions about this AI technology.</h1>
+                    <div class="video-wrapper-left">
+                        <button class="video-button" type="button" aria-label="" >
+                            <h2 class="video-title" id="ai-4-opinion-a"></h2>
+                        </button>
+                        <video id="ai-4-opinion-a-video" playsinline>
+                            <source src="videos/english/ai-4-opinion-a.mp4" type="video/mp4">
+                        </video>
+                    </div>
+                    <div class="video-wrapper-right">
+                        <button class="video-button" type="button" aria-label="" >
+                            <h2 class="video-title" id="ai-4-opinion-b"></h2>
+                        </button>
+                        <video id="ai-4-opinion-b-video" playsinline>
+                            <source src="videos/english/ai-4-opinion-b.mp4" type="video/mp4">
+                        </video>
+                    </div>
+                </div>
+                <button aria-label="" class="close" type="button" onclick="closePopup(this)"></button>
+            </div>
+
+            <button aria-label="" class="object" id="ai-2" type="button" onclick="selectObject(this)" ></button>
+            <div class="popup" id="ai-2-popup" role="dialog">
+                <div class="popup-top">
+                    <div class="popup-image-container">
+                        <img id="ai-2-image" class="popup-image" src="images/ai-2-smart-assistant.svg" alt="">
+                    </div>
+                    <div class="popup-text-container">
+                        <h1 id="ai-2-title"></h1>
+                        <p id="ai-2-description"></p>
+                        <h2 class="question" id="ai-2-question"></h2>
+                    </div>
+                </div>
+                <div class="popup-bottom">
+                    <h1 class="screenreader-only">In the following two videos, people share their contrasting opinions about this AI technology.</h1>
+                    <div class="video-wrapper-left">
+                        <button class="video-button" type="button" aria-label="" >
+                            <h2 class="video-title" id="ai-2-opinion-a"></h2>
+                        </button>
+                        <video id="ai-2-opinion-a-video" playsinline>
+                            <source src="videos/english/ai-2-opinion-a.mp4" type="video/mp4">
+                        </video>
+                    </div>
+                    <div class="video-wrapper-right">
+                        <button class="video-button" type="button" aria-label="" >
+                            <h2 class="video-title" id="ai-2-opinion-b"></h2>
+                        </button>
+                        <video id="ai-2-opinion-b-video" playsinline>
+                            <source src="videos/english/ai-2-opinion-b.mp4" type="video/mp4">
+                        </video>
+                    </div>
+                </div>
+                <button aria-label="" class="close" type="button" onclick="closePopup(this)"></button>
+            </div>
+
+            <button aria-label="" class="object" id="ai-10" type="button" onclick="selectObject(this)" ></button>
+            <div class="popup" id="ai-10-popup" role="dialog">
+                <div class="popup-top">
+                    <div class="popup-image-container">
+                        <img id="ai-10-image" class="popup-image" src="images/ai-10-smart-watch.svg" alt="">
+                    </div>
+                    <div class="popup-text-container">
+                        <h1 id="ai-10-title"></h1>
+                        <p id="ai-10-description"></p>
+                        <h2 class="question" id="ai-10-question"></h2>
+                    </div>
+                </div>
+                <div class="popup-bottom">
+                    <h1 class="screenreader-only">In the following two videos, people share their contrasting opinions about this AI technology.</h1>
+                    <div class="video-wrapper-left">
+                        <button class="video-button" type="button" aria-label="" >
+                            <h2 class="video-title" id="ai-10-opinion-a"></h2>
+                        </button>
+                        <video id="ai-10-opinion-a-video" playsinline>
+                            <source src="videos/english/ai-10-opinion-a.mp4" type="video/mp4">
+                        </video>
+                    </div>
+                    <div class="video-wrapper-right">
+                        <button class="video-button" type="button" aria-label="" >
+                            <h2 class="video-title" id="ai-10-opinion-b"></h2>
+                        </button>
+                        <video id="ai-10-opinion-b-video" playsinline>
+                            <source src="videos/english/ai-10-opinion-b.mp4" type="video/mp4">
+                        </video>
+                    </div>
+                </div>
+                <button aria-label="" class="close" type="button" onclick="closePopup(this)"></button>
+            </div>
+
+            <button aria-label="" class="object" id="ai-6" type="button" onclick="selectObject(this)" ></button>
+            <div class="popup" id="ai-6-popup" role="dialog">
+                <div class="popup-top">
+                    <div class="popup-image-container">
+                        <img id="ai-6-image" class="popup-image" src="images/ai-6-wallet.svg" alt="">
+                    </div>
+                    <div class="popup-text-container">
+                        <h1 id="ai-6-title">n</h1>
+                        <p id="ai-6-description"></p>
+                        <h2 class="question" id="ai-6-question"></h2>
+                    </div>
+                </div>
+                <div class="popup-bottom">
+                    <h1 class="screenreader-only">In the following two videos, people share their contrasting opinions about this AI technology.</h1>
+                    <div class="video-wrapper-left">
+                        <button class="video-button" type="button" aria-label="" >
+                            <h2 class="video-title" id="ai-6-opinion-a"></h2>
+                        </button>
+                        <video id="ai-6-opinion-a-video" playsinline>
+                            <source src="videos/english/ai-6-opinion-a.mp4" type="video/mp4">
+                        </video>
+                    </div>
+                    <div class="video-wrapper-right">
+                        <button class="video-button" type="button" aria-label="" >
+                            <h2 class="video-title" id="ai-6-opinion-b"></h2>
+                        </button>
+                        <video id="ai-6-opinion-b-video" playsinline>
+                            <source src="videos/english/ai-6-opinion-b.mp4" type="video/mp4">
+                        </video>
+                    </div>
+                </div>
+                <button aria-label="" class="close" type="button" onclick="closePopup(this)"></button>
+            </div>
+
+            <button aria-label="" class="object" id="ai-5" type="button" onclick="selectObject(this)" ></button>
+            <div class="popup" id="ai-5-popup" role="dialog">
+                <div class="popup-top">
+                    <div class="popup-image-container">
+                        <img id="ai-5-image" class="popup-image" src="images/ai-5-headphones.svg" alt="">
+                    </div>
+                    <div class="popup-text-container">
+                        <h1 id="ai-5-title"></h1>
+                        <p id="ai-5-description"></p>
+                        <h2 class="question" id="ai-5-question"></h2>
+                    </div>
+                </div>
+                <div class="popup-bottom">
+                    <h1 class="screenreader-only">In the following two videos, people share their contrasting opinions about this AI technology.</h1>
+                    <div class="video-wrapper-left">
+                        <button class="video-button" type="button" aria-label="" >
+                            <h2 class="video-title" id="ai-5-opinion-a"></h2>
+                        </button>
+                        <video id="ai-5-opinion-a-video" playsinline>
+                            <source src="videos/english/ai-5-opinion-a.mp4" type="video/mp4">
+                        </video>
+                    </div>
+                    <div class="video-wrapper-right">
+                        <button class="video-button" type="button" aria-label="" >
+                            <h2 class="video-title" id="ai-5-opinion-b"></h2>
+                        </button>
+                        <video id="ai-5-opinion-b-video" playsinline>
+                            <source src="videos/english/ai-5-opinion-b.mp4" type="video/mp4">
+                        </video>
+                    </div>
+                </div>
+                <button aria-label="" class="close" type="button" onclick="closePopup(this)"></button>
+            </div>
+
+            <div class="overlay" id="overlay"></div>
+        </div>
+    </div>
+
+    <script src="js/text.js"></script>
+    <script src="js/activity.js"></script>
+</body>
+</html>

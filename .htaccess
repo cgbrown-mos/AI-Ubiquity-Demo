@@ -1,0 +1,3 @@
+# redirect works on server, but not local machine
+# not sure why
+RedirectMatch ^/ai-all-around/es /ai-all-around/?lang=es
